@@ -1,7 +1,5 @@
 # 안녕하세요, AX 엔지니어 김준하입니다 👋
 
-LLM과 RAG를 활용한 업무 자동화, 멀티 에이전트 오케스트레이션, 데이터 성능 평가 및 백엔드 개발에 집중하고 있습니다.
-
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-JUNHA.AX-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://kimjunha-portfolio.vercel.app/)
 
 ## 🛠 Technical Skills
