@@ -1,4 +1,4 @@
-# 안녕하세요, AX 엔지니어 김준하입니다 👋
+# 안녕하세요 AX 엔지니어 김준하입니다
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-JUNHA.AX-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://kimjunha-portfolio.vercel.app/)
 
