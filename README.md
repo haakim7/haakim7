@@ -30,9 +30,16 @@
 
 ### ☁️ Infra
 
-![Docker](https://img.shields.io/badge/Docker-167BD7?style=for-the-badge&logo=docker&logoColor=white) ![Render (Web / AI Server)](https://img.shields.io/badge/Render%20%28Web%20%2F%20AI%20Server%29-5936B4?style=for-the-badge&logo=render&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white) ![Git / GitHub](https://img.shields.io/badge/Git%20%2F%20GitHub-D14836?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-167BD7?style=for-the-badge&logo=docker&logoColor=white) ![Render (Web / AI Server)](https://img.shields.io/badge/Render%20%28Web%20%2F%20AI%20Server%29-5936B4?style=for-the-badge&logo=render&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
 
 ### 📱 Mobile
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-168446?style=for-the-badge&logo=android&logoColor=white) ![MVVM (ViewModel, LiveData, Repository)](https://img.shields.io/badge/MVVM%20%28ViewModel%2C%20LiveData%2C%20Repository%29-3558BD?style=for-the-badge&logoColor=white) ![Coroutines / Flow](https://img.shields.io/badge/Coroutines%20%2F%20Flow-7746C9?style=for-the-badge&logo=kotlin&logoColor=white) ![Google Maps SDK](https://img.shields.io/badge/Google%20Maps%20SDK-356AC3?style=for-the-badge&logo=googlemaps&logoColor=white) ![FusedLocationProviderClient](https://img.shields.io/badge/FusedLocationProviderClient-22856B?style=for-the-badge&logoColor=white)
 
+### ⚙️ Dev Tools
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-168B78?style=for-the-badge&logo=openai&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-111111?style=for-the-badge&logo=cursor&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-387D36?style=for-the-badge&logo=androidstudio&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=183820) ![Markdown](https://img.shields.io/badge/Markdown-111111?style=for-the-badge&logo=markdown&logoColor=white)
+
+### 🤝 Collaboration
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-111111?style=for-the-badge&logo=notion&logoColor=white)
